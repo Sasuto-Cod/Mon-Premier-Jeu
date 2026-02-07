@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://yak2xdbin6h3"]
+
+[ext_resource type="Script" uid="uid://di3euquliotlo" path="res://barre_de_vie.gd" id="1_hhtpm"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ex40d"]
+bg_color = Color(1, 0, 0, 1)
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=978833909]
+script = ExtResource("1_hhtpm")
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=500963938]
+offset_right = 149.0
+offset_bottom = 27.0
+size_flags_horizontal = 4
+size_flags_vertical = 1
+theme_override_styles/fill = SubResource("StyleBoxFlat_ex40d")
+step = 1.0
+show_percentage = false

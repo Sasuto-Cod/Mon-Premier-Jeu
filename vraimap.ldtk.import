@@ -1,0 +1,37 @@
+[remap]
+
+importer="ldtk.import"
+type="PackedScene"
+uid="uid://bxlvm6uaovhl3"
+path="res://.godot/imported/vraimap.ldtk-349bb31b51203704364217e09e4f46eb.scn"
+
+[deps]
+
+files=["res:///tilesets/tileset_48px.res", "res:///tilesets/tileset_16px.res", "res://.godot/imported/vraimap.ldtk-349bb31b51203704364217e09e4f46eb.scn"]
+
+source_file="res://vraimap.ldtk"
+dest_files=["res://.godot/imported/vraimap.ldtk-349bb31b51203704364217e09e4f46eb.scn", "res:///tilesets/tileset_48px.res", "res:///tilesets/tileset_16px.res", "res://.godot/imported/vraimap.ldtk-349bb31b51203704364217e09e4f46eb.scn"]
+
+[params]
+
+World=""
+group_world_layers=false
+Level=""
+pack_levels=false
+Layer=""
+layers_always_visible=false
+Tileset=""
+tileset_custom_data=true
+integer_grid_tilesets=true
+atlas_texture_type=0
+Entity=""
+resolve_entityrefs=true
+use_entity_placeholders=true
+Post Import=""
+tileset_post_import=""
+entities_post_import=""
+level_post_import=""
+world_post_import=""
+Debug=""
+force_tileset_reimport=false
+verbose_output=false

@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://dp4hvibyfsr7p"]
+
+[ext_resource type="Script" uid="uid://dnp33bhmu5wb2" path="res://canvas_layer.gd" id="1_v2lfg"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_v2lfg"]
+font_size = 131
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1159722613]
+process_mode = 3
+script = ExtResource("1_v2lfg")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1541376439]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="ColorRect" unique_id=818951877]
+layout_mode = 0
+offset_left = 181.0
+offset_top = 71.0
+offset_right = 932.0
+offset_bottom = 251.0
+text = "GAME OVER"
+label_settings = SubResource("LabelSettings_v2lfg")
+
+[node name="CenterContainer" type="CenterContainer" parent="ColorRect" unique_id=309210910]
+layout_mode = 0
+offset_left = 170.0
+offset_top = 290.0
+offset_right = 953.0
+offset_bottom = 584.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect/CenterContainer" unique_id=325615267]
+layout_mode = 2
+alignment = 1
+
+[node name="Rejouer" type="Button" parent="ColorRect/CenterContainer/VBoxContainer" unique_id=1957518691]
+layout_mode = 2
+theme_override_font_sizes/font_size = 100
+text = "REJOUER"
+
+[node name="Quitter" type="Button" parent="ColorRect/CenterContainer/VBoxContainer" unique_id=1818369140]
+layout_mode = 2
+theme_override_font_sizes/font_size = 100
+text = "QUITTER"
+
+[connection signal="pressed" from="ColorRect/CenterContainer/VBoxContainer/Rejouer" to="." method="_on_rejouer_pressed"]
+[connection signal="pressed" from="ColorRect/CenterContainer/VBoxContainer/Quitter" to="." method="_on_quitter_pressed"]

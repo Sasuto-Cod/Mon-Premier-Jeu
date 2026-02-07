@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://cl8iip8cn6lux"]
+
+[ext_resource type="PackedScene" uid="uid://bxlvm6uaovhl3" path="res://vraimap.ldtk" id="1_pdcit"]
+[ext_resource type="PackedScene" uid="uid://dp4hvibyfsr7p" path="res://canvas_layer.tscn" id="2_htie0"]
+[ext_resource type="PackedScene" uid="uid://bywdy5jnlnq7q" path="res://barre_mini_jeux.tscn" id="2_n6jb0"]
+[ext_resource type="PackedScene" uid="uid://bx5rghx1jcsjj" path="res://player.tscn" id="2_qwqwf"]
+[ext_resource type="PackedScene" uid="uid://yak2xdbin6h3" path="res://barre de vie.tscn" id="3_htie0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pdcit"]
+size = Vector2(47, 30)
+
+[node name="vraimap" unique_id=1741948821 instance=ExtResource("1_pdcit")]
+
+[node name="Level_0" parent="." index="0" unique_id=702608054]
+iid = ""
+size = Vector2i(0, 0)
+bg_color = Color(0, 0, 0, 1)
+
+[node name="barre_mini_jeux" parent="Level_0" index="0" unique_id=777578207 instance=ExtResource("2_n6jb0")]
+visible = false
+
+[node name="CanvasLayer" parent="Level_0" index="1" unique_id=1159722613 instance=ExtResource("2_htie0")]
+visible = false
+
+[node name="Collision-values" parent="Level_0" index="6" unique_id=1327956718]
+visible = false
+
+[node name="Fruit" parent="Level_0/Consomme" parent_id_path=PackedInt32Array(1452564460) index="0" unique_id=2009283225]
+fields = {
+"Type_fruit": ["POMME", "PECHE", "ORANGE"],
+"fruit_manger": false,
+"panier_fruit": "panier_fruit"
+}
+
+[node name="Area2D" type="Area2D" parent="Level_0/Consomme/Fruit" index="1" unique_id=409751311]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Level_0/Consomme/Fruit/Area2D" index="0" unique_id=365344844]
+position = Vector2(-0.5, 12)
+shape = SubResource("RectangleShape2D_pdcit")
+
+[node name="Label" type="Label" parent="Level_0/Consomme/Fruit" index="2" unique_id=1913135290]
+visible = false
+offset_left = -27.0
+offset_top = -45.0
+offset_right = 42.0
+offset_bottom = -22.0
+text = "MANGER"
+
+[node name="PanelContainer" type="PanelContainer" parent="Level_0/Consomme/Fruit" index="3" unique_id=2029466711]
+visible = false
+offset_left = -36.0
+offset_top = -23.0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Level_0/Consomme/Fruit/PanelContainer" index="0" unique_id=798101296]
+layout_mode = 2
+
+[node name="CanvasLayer2" parent="Level_0" index="8" unique_id=978833909 instance=ExtResource("3_htie0")]
+
+[node name="Player" parent="." index="1" unique_id=384333095 instance=ExtResource("2_qwqwf")]
+position = Vector2(605, 307)

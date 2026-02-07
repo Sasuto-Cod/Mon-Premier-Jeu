@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://ca0vouamlmvxw"]
+
+[ext_resource type="PackedScene" uid="uid://wg4g4qolpyd" path="res://maptest.ldtk" id="1_c5bv7"]
+
+[node name="maptest" unique_id=272732540 instance=ExtResource("1_c5bv7")]
+y_sort_enabled = true
+
+[node name="Level_0" parent="." index="0" unique_id=2088924610]
+y_sort_enabled = true
